@@ -33,7 +33,7 @@ As a Data Scientist, I apply advanced analytics, machine learning, and statistic
 ## My Skill Set  
 <table><tr><td valign="top" width="33%">
 
-### Data Engineering  
+### Data Science   
 <div align="center">  
 <a href="https://kafka.apache.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/apache_kafka-icon.svg" alt="Kafka" height="50" /></a>  
 <a href="https://pytorch.org/" target="_blank"><img style="margin: 10px" src="https://profilinator.rishav.dev/skills-assets/pytorch-icon.svg" alt="pytorch" height="50" /></a>  
